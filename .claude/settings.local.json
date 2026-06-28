@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(npm init *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/anooopg/.nvm/versions/**)",
+      "Read(//Users/anooopg/**)",
+      "Read(//Users/anooopg/.volta/**)",
+      "Read(//usr/bin/**)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(mkdir -p /Users/anooopg/.claude/projects/-Users-anooopg-Desktop-neostream/memory/)"
+    ],
+    "additionalDirectories": [
+      "/Users/anooopg/.claude/projects/-Users-anooopg-Desktop-neostream"
+    ]
+  }
+}
